@@ -1,0 +1,167 @@
+[
+    {
+        "name": "python",
+        "category": "Programming",
+        "academic_year": "first year",
+        "status": "In Progress",
+        "progress": 45,
+        "records": {
+            "2026-11-07": "completed",
+            "2026-12-22": "completed",
+            "2026-12-25": "completed",
+            "2026-12-26": "completed"
+        }
+    },
+    {
+        "name": "dsa",
+        "category": "Programming",
+        "academic_year": "First Year",
+        "status": "Not Started",
+        "progress": 0,
+        "records": {
+            "2026-11-08": "completed",
+            "2026-12-22": "completed",
+            "2026-12-25": "completed"
+        }
+    },
+    {
+        "name": "C Programming",
+        "category": "Technical",
+        "academic_year": "First",
+        "status": "In Progress",
+        "progress": 55,
+        "records": {
+            "2026-12-26": "completed"
+        }
+    },
+    {
+        "name": "Engineering Mathematics",
+        "category": "Technical",
+        "academic_year": "First",
+        "status": "Not Started",
+        "progress": 0,
+        "records": {}
+    },
+    {
+        "name": "Problem Solving",
+        "category": "Technical",
+        "academic_year": "First",
+        "status": "Not Started",
+        "progress": 0,
+        "records": {}
+    },
+    {
+        "name": "Git and GitHub",
+        "category": "Technical",
+        "academic_year": "First",
+        "status": "Completed",
+        "progress": 100,
+        "records": {}
+    },
+    {
+        "name": "Communication Skills",
+        "category": "Professional",
+        "academic_year": "First",
+        "status": "Not Started",
+        "progress": 0,
+        "records": {}
+    },
+    {
+        "name": "English Proficiency",
+        "category": "Professional",
+        "academic_year": "First",
+        "status": "Not Started",
+        "progress": 0,
+        "records": {}
+    },
+    {
+        "name": "Presentation Skills",
+        "category": "Professional",
+        "academic_year": "First",
+        "status": "Not Started",
+        "progress": 0,
+        "records": {}
+    },
+    {
+        "name": "Time Management",
+        "category": "Professional",
+        "academic_year": "First",
+        "status": "In Progress",
+        "progress": 10,
+        "records": {}
+    },
+    {
+        "name": "Aptitude Preparation",
+        "category": "Career Preparation",
+        "academic_year": "First",
+        "status": "Not Started",
+        "progress": 0,
+        "records": {}
+    },
+    {
+        "name": "Technical Interview Preparation",
+        "category": "Career Preparation",
+        "academic_year": "First",
+        "status": "Not Started",
+        "progress": 0,
+        "records": {
+            "2026-12-26": "completed"
+        }
+    },
+    {
+        "name": "Resume Building",
+        "category": "Career Preparation",
+        "academic_year": "First",
+        "status": "Not Started",
+        "progress": 0,
+        "records": {}
+    },
+    {
+        "name": "Coding Practice",
+        "category": "Career Preparation",
+        "academic_year": "First",
+        "status": "Not Started",
+        "progress": 0,
+        "records": {}
+    },
+    {
+        "name": "Object Oriented Programming",
+        "category": "Programming",
+        "academic_year": "Second",
+        "status": "Not Started",
+        "progress": 0,
+        "records": {}
+    },
+    {
+        "name": "NumPy",
+        "category": "AI Foundations",
+        "academic_year": "Second",
+        "status": "Not Started",
+        "progress": 0,
+        "records": {}
+    },
+    {
+        "name": "Data Visualization",
+        "category": "AI Foundations",
+        "academic_year": "Second",
+        "status": "Not Started",
+        "progress": 0,
+        "records": {}
+    },
+    {
+        "name": "Operating Systems",
+        "category": "Core Concepts",
+        "academic_year": "Second",
+        "status": "Not Started",
+        "progress": 0,
+        "records": {}
+    },
+    {
+        "name": "OOP java",
+        "category": "",
+        "academic_year": "First",
+        "status": "Not Started",
+        "progress": 0.0,
+        "records": {}
+    }
+]
